@@ -1,4 +1,5 @@
-# bitcoin-sovereign-ops-dashboard
+# Bitcoin Sovereign Ops Dashboard
+
 A local-first, privacy-first, hardened dashboard that acts like:  “NORAD for your Bitcoin stack”  Not just a UI — a control plane.
 
  A personal Bitcoin “data sovereignty” server. A self-hosted Rust service that ingests your wallet xpubs/descriptors, syncs against your own Electrs/Fulcrum/Esplora node, and exposes a clean local API + dashboard — so every app you use (Sparrow, tax software, net-worth trackers, Home Assistant) reads from your node instead of phoning home to block explorers. Think “Pi-hole for your Bitcoin data.” Mempool.space and BTC RPC Explorer exist but are public-explorer-shaped, not personal-aggregator-shaped. Tailscale fits perfectly — your phone hits your home dashboard over the tailnet.
